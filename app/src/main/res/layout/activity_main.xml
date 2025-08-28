@@ -4,26 +4,35 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
+    android:background="#000"
     android:gravity="center"
+    android:orientation="vertical"
     android:padding="16dp"
-    android:background="#111827"
     tools:context=".MainActivity">
 
     <TextView
         android:id="@+id/textViewNome"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="A.Souza"
+        android:layout_marginBottom="24dp"
+        android:text="Alan Ferreira de Souza"
         android:textColor="@android:color/white"
-        android:textSize="24sp"
-        android:layout_marginBottom="24dp"/>
+        android:textSize="29sp" />
+
+    <TextView
+        android:id="@+id/textViewNome2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:text="Aug28, 2025"
+        android:textColor="@android:color/white"
+        android:textSize="24sp" />
 
     <Button
         android:id="@+id/buttonClique"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Click Here"/>
+        android:text="Click Here" />
 
 </LinearLayout>
 

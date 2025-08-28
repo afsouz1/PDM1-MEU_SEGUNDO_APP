@@ -21,7 +21,7 @@ class MainActivity : AppCompatActivity() {
         meuBotao.setOnClickListener{
 
             // 3. Ação a ser executada quando o botão for clicado
-            Toast.makeText(this, "Bem-vindo!", Toast.LENGTH_LONG).show()
+            Toast.makeText(this, "Bem-vindo ao meu App!", Toast.LENGTH_SHORT).show()
         }
 
 
